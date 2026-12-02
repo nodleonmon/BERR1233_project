@@ -1,0 +1,306 @@
+@import url("https://fonts.googleapis.com/css?family=Roboto+Condensed");
+@import url("https://fonts.googleapis.com/css?family=Raleway");
+@import url("https://fonts.googleapis.com/css?family=Titillium+Web:700");
+body {
+  font-family: 'Raleway', sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Roboto Condensed', sans-serif;
+}
+.align-right {
+  text-align: right;
+}
+.align-left {
+  text-align: left;
+}
+.inline li {
+  display: inline-block;
+}
+.nopadnomar {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.nobullet li {
+  list-style: none;
+}
+.join-now {
+  font-size: 1.8em;
+  color: #c2efeb;
+  border: 1px solid #c2efeb;
+  padding: 10px;
+  border-radius: 15px;
+  text-decoration: none !important;
+  margin-bottom: 20px;
+  display: inline-block;
+}
+.join-now:hover {
+  background: #c2efeb;
+  color: #6ea4bf !important;
+}
+.join-now:focus {
+  outline: 0;
+}
+#logo {
+  color: #fff !important;
+  font-family: 'Titillium Web', sans-serif;
+}
+#icon {
+  font-size: 12em;
+  color: #fff;
+}
+#goto {
+  margin-top: 30px;
+  font-family: 'Titillium Web', sans-serif;
+}
+#promo-bg {
+  background-image: url("../images/windowrain.jpg");
+  background-size: cover;
+  min-height: 100vh;
+}
+#promo-content {
+  padding-top: 20px;
+  text-align: center;
+  color: #c2efeb;
+}
+#promo-content h1 {
+  color: #fff;
+}
+#promo-content a {
+  color: #c2efeb;
+  text-decoration: underline;
+}
+#promo-content hr {
+  border: none;
+  border-bottom: 1px dashed #c2efeb;
+}
+#promo-content div > div {
+  margin-bottom: 20px;
+}
+#header #header-full-left h1 {
+  padding: 0;
+  margin: 0;
+  font-size: 2.5em;
+  color: #c2efeb;
+}
+#header #header-full-right {
+  text-align: right;
+}
+#header #header-full-right li {
+  margin-left: 15px;
+}
+#header #header-full-right li a {
+  color: #fff;
+  font-size: 1.1em;
+}
+#header #header-full-right li a:hover {
+  text-decoration: none;
+  color: #575757;
+}
+#header #header-full-right #main-menu-full {
+  padding-top: 10px;
+}
+#header #header-full-right #main-menu-full .login {
+  border: 1px solid #c2efeb;
+  padding: 5px 10px;
+  border-radius: 3px;
+  background: #c2efeb;
+}
+#header #header-full-right #main-menu-full .login:focus {
+  outline: 0;
+}
+#header #header-full-right #main-menu-full .login:hover {
+  background: transparent;
+}
+#header #header-full-right #main-menu-full .login a {
+  color: #6ea4bf;
+}
+#header #header-full-right #main-menu-full .login a:hover {
+  color: #c2efeb;
+}
+#header #header-full-right #main-menu-full .login a:focus {
+  outline: 0;
+  text-decoration: none;
+}
+#header #menu-row {
+  padding-bottom: 15px;
+}
+#menu-desktop {
+  padding-top: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #c2efeb;
+  margin-bottom: 15px;
+}
+#content {
+  color: #606060;
+  padding-bottom: 20px;
+}
+#content h1,
+#content h2,
+#content h3,
+#content h4,
+#content h5,
+#content h6 {
+  color: #361e26;
+  text-align: center;
+}
+#footer {
+  background: #575757;
+  color: #fff;
+  font-size: 80%;
+  padding: 20px 0 5px;
+}
+#footer #credit {
+  padding: 20px 0 10px;
+  text-align: center;
+  font-size: 80%;
+}
+#footer a {
+  color: #fff;
+}
+.front .navbar-default {
+  background: transparent;
+  border-color: transparent;
+}
+.front .navbar-default .navbar-brand {
+  color: #fff;
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: 900;
+}
+.front .navbar-default .navbar-toggle .icon-bar {
+  background: #fff;
+}
+.front .navbar-default .navbar-toggle:hover {
+  background: transparent;
+}
+.front .navbar-default .navbar-nav>li>a {
+  color: #fff;
+}
+.front .navbar-default .navbar-collapse {
+  background: #575757;
+  border: none;
+}
+.front .thumb-info {
+  font-size: 9em;
+  text-align: center;
+}
+.front .modal-header {
+  background: #6ea4bf;
+  border-radius: 4px 4px 0 0;
+}
+.front .modal-header .modal-title {
+  color: #fff;
+}
+.front .modal-header button.close {
+  color: #fff;
+}
+.front .modal-body h1,
+.front .modal-body h2,
+.front .modal-body h3,
+.front .modal-body h4,
+.front .modal-body h5,
+.front .modal-body h6 {
+  margin-top: 0;
+}
+.front .btn-primary {
+  background: #41337a;
+  border-color: #361e26;
+}
+#dashboard .btn-primary {
+  background: #41337a;
+  border-color: #361e26;
+}
+#dashboard .btn-primary:hover {
+  background: #361e26;
+}
+#dashboard .breadcrumb {
+  font-size: 80%;
+}
+#dashboard-top {
+  height: 10px;
+  background-image: url("../img/windowrain.jpg");
+  background-size: cover;
+}
+#dashboard-menu-header .navbar {
+  border-radius: 0;
+}
+#dashboard-menu-header .navbar .navbar-header a {
+  color: #fff;
+}
+#dashboard-menu-header .navbar .navbar-header .navbar-toggle {
+  border: 1px solid #fff;
+}
+#dashboard-menu-header .navbar-blue {
+  background-color: #6ea4bf;
+}
+#dashboard-menu-header .navbar-blue a {
+  color: #fff;
+}
+#dashboard-menu-header .navbar-collapse a:hover {
+  background: #361e26;
+}
+#dashboard-menu-header .icon-bar {
+  background: #fff;
+}
+#dashboard-menu-header .form-control {
+  border: none;
+}
+#dashboard-menu-header .dropdown-menu {
+  background: #41337a;
+}
+#dashboard-menu-header .nav .open a:focus {
+  background: #41337a;
+}
+#dashboard-menu-header .nav .open a:active {
+  background: #41337a;
+}
+#dashboard-menu-header .nav .open a:hover {
+  background: #361e26;
+}
+#dashboard-menu-header .nav li a:focus {
+  background: #361e26;
+}
+#dashboard-menu-header .btn-search {
+  background: transparent;
+  color: #fff;
+}
+#dashboard-content {
+  padding: 0 0 10px 0;
+}
+#dashboard-side-content h1,
+#dashboard-side-content h2,
+#dashboard-side-content h3,
+#dashboard-side-content h4,
+#dashboard-side-content h5,
+#dashboard-side-content h6 {
+  border-bottom: 1px dashed #361e26;
+  padding-bottom: 10px;
+}
+#dashboard-side-content h1 {
+  font-size: 1.2em;
+}
+#dashboard-side-content ul {
+  padding: 0;
+  margin: 0;
+}
+#dashboard-side-content ul li {
+  list-style: none;
+}
+#dashboard-footer {
+  background: #575757;
+  color: #fff;
+  font-size: 80%;
+  padding: 20px 0 5px;
+}
+#dashboard-footer #credit {
+  padding: 20px 0 10px;
+  text-align: center;
+  font-size: 80%;
+}
+#dashboard-footer a {
+  color: #fff;
+}
