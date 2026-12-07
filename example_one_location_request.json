@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "resultset": {
+      "count": 6,
+      "offset": 0,
+      "limit": 50,
+      "locationid": "LOCATION:237",
+      "datasetid": "FORECAST",
+      "datacategoryid": "GENERAL"
+    }
+  },
+  "results": [
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12", 
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FGM",
+      "value": "No Rain",
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": {
+        "ref": null,
+        "valid_from": "2026-12-08T00:20:00+08:00",
+        "valid_to": null
+      }
+    },
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12",
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FGA",
+      "value": "Thunderstorms",
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": {
+        "ref": null,
+        "valid_from": "2026-12-08T00:30:00+08:00",
+        "valid_to": null
+      }
+    },
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12",
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FGN",
+      "value": "No Rain",
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": {
+        "ref": null,
+        "valid_from": "2026-12-08T00:30:00+08:00",
+        "valid_to": null
+      }
+    },
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12",
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FMAXT",
+      "value": 33,
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": {
+        "unit": "Celcius",
+        "ref": null,
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12",
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FMINT",
+      "value": 24,
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": {
+        "unit": "Celcius",
+        "ref": null,
+        "valid_from": null,
+        "valid_to": null
+      }
+    },
+    {
+      "locationid": "LOCATION:237",
+      "locationname": "PUTRAJAYA",
+      "locationrootid": "LOCATION:12",
+      "locationrootname": "PUTRAJAYA",
+      "date": "2026-12-08T00:00:00+08:00",
+      "datatype": "FSIGW",
+      "value": "Thunderstorms",
+      "latitude": 2.91667,
+      "longitude": 101.7,
+      "attributes": { 
+        "code": "tstorm",
+        "when": "Morning and Afternoon",
+        "ref": null,
+        "valid_from": null,
+        "valid_to": null
+      }
+    }
+  ]
+}
