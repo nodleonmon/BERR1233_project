@@ -1,0 +1,14 @@
+cmake_minimum_required(VERSION 3.15)
+project(MyCurlProject CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+# Automatically find installed libcurl and nlohmann_json on any OS
+find_package(CURL REQUIRED)
+find_package(nlohmann_json REQUIRED)
+
+add_executable(app request_and_parse.cpp)
+
+# Link the libraries automatically (replaces -lcurl)
+target_link_libraries(app PRIVATE CURL::libcurl nlohmann_json::nlohmann_json)
