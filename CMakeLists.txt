@@ -8,9 +8,13 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 find_package(CURL REQUIRED)
 find_package(nlohmann_json REQUIRED)
 
-add_executable(app weather_main
+add_executable(app 
+    weather_main.cpp
     src/request_and_parse.cpp
-    include/request_and_parse.hpp)
+    include/request_and_parse.hpp
+    tests/tests_api.cpp
+    include/weather_structs.hpp)
 
 # Link the libraries automatically (replaces -lcurl)
+target_include_directories(app PRIVATE include)
 target_link_libraries(app PRIVATE CURL::libcurl nlohmann_json::nlohmann_json)

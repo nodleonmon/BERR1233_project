@@ -1,5 +1,7 @@
 #pragma once 
 #include <string>
 #include <nlohmann/json.hpp>
+#include "weather_structs.hpp"
 
-nlohmann::json fetchCurrentWeather();
+Weather fetchSpecificCurrentWeather();
+nlohmann::json fetchAllCurrentWeather();
