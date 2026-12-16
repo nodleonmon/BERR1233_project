@@ -1,0 +1,3710 @@
+{
+    "metadata": {
+        "counts_by_category": {
+            "DISTRICT": 181,
+            "STATE": 16,
+            "TOURISTDEST": 40,
+            "TOWN": 227
+        },
+        "source": "https://api.met.gov.my/v2.1/locations",
+        "total_count": 464
+    },
+    "results": [
+        {
+            "id": "LOCATION:1",
+            "latitude": 1.4655,
+            "locationcategoryid": "STATE",
+            "longitude": 103.7578,
+            "name": "JOHOR"
+        },
+        {
+            "id": "LOCATION:2",
+            "latitude": 6.12104,
+            "locationcategoryid": "STATE",
+            "longitude": 100.36014,
+            "name": "KEDAH"
+        },
+        {
+            "id": "LOCATION:3",
+            "latitude": 6.05666,
+            "locationcategoryid": "STATE",
+            "longitude": 102.26451,
+            "name": "KELANTAN"
+        },
+        {
+            "id": "LOCATION:4",
+            "latitude": 3.1429996,
+            "locationcategoryid": "STATE",
+            "longitude": 101.6947998,
+            "name": "KUALA LUMPUR"
+        },
+        {
+            "id": "LOCATION:5",
+            "latitude": 4.890934,
+            "locationcategoryid": "STATE",
+            "longitude": 114.942834,
+            "name": "LABUAN"
+        },
+        {
+            "id": "LOCATION:6",
+            "latitude": 2.2319263,
+            "locationcategoryid": "STATE",
+            "longitude": 102.294251,
+            "name": "MELAKA"
+        },
+        {
+            "id": "LOCATION:7",
+            "latitude": 2.7297,
+            "locationcategoryid": "STATE",
+            "longitude": 101.9381,
+            "name": "NEGERI SEMBILAN"
+        },
+        {
+            "id": "LOCATION:8",
+            "latitude": 3.8077,
+            "locationcategoryid": "STATE",
+            "longitude": 103.326,
+            "name": "PAHANG"
+        },
+        {
+            "id": "LOCATION:9",
+            "latitude": 5.41123,
+            "locationcategoryid": "STATE",
+            "longitude": 100.33543,
+            "name": "PULAU PINANG"
+        },
+        {
+            "id": "LOCATION:10",
+            "latitude": 4.5841,
+            "locationcategoryid": "STATE",
+            "longitude": 101.0829,
+            "name": "PERAK"
+        },
+        {
+            "id": "LOCATION:11",
+            "latitude": 6.4407,
+            "locationcategoryid": "STATE",
+            "longitude": 100.1979,
+            "name": "PERLIS"
+        },
+        {
+            "id": "LOCATION:12",
+            "latitude": 2.91667,
+            "locationcategoryid": "STATE",
+            "longitude": 101.7,
+            "name": "PUTRAJAYA"
+        },
+        {
+            "id": "LOCATION:13",
+            "latitude": 5.9749,
+            "locationcategoryid": "STATE",
+            "longitude": 116.0724,
+            "name": "SABAH"
+        },
+        {
+            "id": "LOCATION:14",
+            "latitude": 1.58333,
+            "locationcategoryid": "STATE",
+            "longitude": 110.33333,
+            "name": "SARAWAK"
+        },
+        {
+            "id": "LOCATION:15",
+            "latitude": 3.08507,
+            "locationcategoryid": "STATE",
+            "longitude": 101.53281,
+            "name": "SELANGOR"
+        },
+        {
+            "id": "LOCATION:16",
+            "latitude": 5.3302,
+            "locationcategoryid": "STATE",
+            "longitude": 103.1408,
+            "name": "TERENGGANU"
+        },
+        {
+            "id": "LOCATION:19",
+            "latitude": 2.0251,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.3328,
+            "name": "KLUANG"
+        },
+        {
+            "id": "LOCATION:20",
+            "latitude": 1.7381,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.8999,
+            "name": "KOTA TINGGI"
+        },
+        {
+            "id": "LOCATION:18",
+            "latitude": 1.4655,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.7578,
+            "name": "JOHOR BAHRU"
+        },
+        {
+            "id": "LOCATION:25",
+            "latitude": 2.5148,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.8158,
+            "name": "SEGAMAT"
+        },
+        {
+            "id": "LOCATION:26",
+            "latitude": 1.51638,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.3839109,
+            "name": "PONTIAN"
+        },
+        {
+            "id": "LOCATION:22",
+            "latitude": 2.4312,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.8405,
+            "name": "MERSING"
+        },
+        {
+            "id": "LOCATION:339",
+            "latitude": 1.6626699,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.5979733,
+            "name": "KULAI"
+        },
+        {
+            "id": "LOCATION:603",
+            "latitude": 2.2732482,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.5433991,
+            "name": "TANGKAK"
+        },
+        {
+            "id": "LOCATION:23",
+            "latitude": 2.0442,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.5689,
+            "name": "MUAR"
+        },
+        {
+            "id": "LOCATION:17",
+            "latitude": 1.8548,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.9325,
+            "name": "BATU PAHAT"
+        },
+        {
+            "id": "LOCATION:29",
+            "latitude": 6.40508,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.43982,
+            "name": "KUBANG PASU"
+        },
+        {
+            "id": "LOCATION:31",
+            "latitude": 6.13164,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.34853,
+            "name": "KOTA SETAR"
+        },
+        {
+            "id": "LOCATION:30",
+            "latitude": 5.32403,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.60851,
+            "name": "KULIM"
+        },
+        {
+            "id": "LOCATION:36",
+            "latitude": 6.03482,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.8603,
+            "name": "SIK"
+        },
+        {
+            "id": "LOCATION:35",
+            "latitude": 6.17055,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.51885,
+            "name": "POKOK SENA"
+        },
+        {
+            "id": "LOCATION:34",
+            "latitude": 5.98458,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.60732,
+            "name": "PENDANG"
+        },
+        {
+            "id": "LOCATION:33",
+            "latitude": 6.24734,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.77145,
+            "name": "PADANG TERAP"
+        },
+        {
+            "id": "LOCATION:425",
+            "latitude": 5.1194376,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.5220948,
+            "name": "BANDAR BAHARU"
+        },
+        {
+            "id": "LOCATION:32",
+            "latitude": 6.33333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 99.75,
+            "name": "LANGKAWI"
+        },
+        {
+            "id": "LOCATION:37",
+            "latitude": 5.7905,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.39426,
+            "name": "YAN"
+        },
+        {
+            "id": "LOCATION:27",
+            "latitude": 5.67806,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.9177,
+            "name": "BALING"
+        },
+        {
+            "id": "LOCATION:28",
+            "latitude": 5.56667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.33333,
+            "name": "KUALA MUDA"
+        },
+        {
+            "id": "LOCATION:48",
+            "latitude": 6.19776,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.17098,
+            "name": "TUMPAT"
+        },
+        {
+            "id": "LOCATION:42",
+            "latitude": 5.5313,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.19925,
+            "name": "KUALA KRAI"
+        },
+        {
+            "id": "LOCATION:44",
+            "latitude": 5.76407,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.21414,
+            "name": "MACHANG"
+        },
+        {
+            "id": "LOCATION:46",
+            "latitude": 5.83333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.4,
+            "name": "PASIR PUTEH"
+        },
+        {
+            "id": "LOCATION:47",
+            "latitude": 5.66667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.0,
+            "name": "TANAH MERAH"
+        },
+        {
+            "id": "LOCATION:39",
+            "latitude": 4.8823,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.9644,
+            "name": "GUA MUSANG"
+        },
+        {
+            "id": "LOCATION:38",
+            "latitude": 6.06667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.4,
+            "name": "BACHOK"
+        },
+        {
+            "id": "LOCATION:45",
+            "latitude": 6.0424976,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.1427782,
+            "name": "PASIR MAS"
+        },
+        {
+            "id": "LOCATION:41",
+            "latitude": 6.05666,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.26451,
+            "name": "KOTA BHARU"
+        },
+        {
+            "id": "LOCATION:40",
+            "latitude": 5.71493,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.88418,
+            "name": "JELI"
+        },
+        {
+            "id": "LOCATION:49",
+            "latitude": 3.14309,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.68653,
+            "name": "KUALA LUMPUR"
+        },
+        {
+            "id": "LOCATION:669",
+            "latitude": 5.3333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:5",
+            "longitude": 115.2,
+            "name": "FP LABUAN"
+        },
+        {
+            "id": "LOCATION:765",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:6",
+            "longitude": null,
+            "name": "CENTRAL MELAKA"
+        },
+        {
+            "id": "LOCATION:52",
+            "latitude": 2.3096,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.4281,
+            "name": "JASIN"
+        },
+        {
+            "id": "LOCATION:51",
+            "latitude": 2.3804,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.2089,
+            "name": "ALOR GAJAH"
+        },
+        {
+            "id": "LOCATION:53",
+            "latitude": 2.1674,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.3273,
+            "name": "MELAKA TENGAH"
+        },
+        {
+            "id": "LOCATION:56",
+            "latitude": 2.7389,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.2487,
+            "name": "KUALA PILAH"
+        },
+        {
+            "id": "LOCATION:57",
+            "latitude": 2.5228,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.7959,
+            "name": "PORT DICKSON"
+        },
+        {
+            "id": "LOCATION:55",
+            "latitude": 2.869634,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.4696778,
+            "name": "JEMPOL"
+        },
+        {
+            "id": "LOCATION:54",
+            "latitude": 3.0606425,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.133645,
+            "name": "JELEBU"
+        },
+        {
+            "id": "LOCATION:59",
+            "latitude": 2.7297,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.9381,
+            "name": "SEREMBAN"
+        },
+        {
+            "id": "LOCATION:58",
+            "latitude": 2.5897,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.0913,
+            "name": "REMBAU"
+        },
+        {
+            "id": "LOCATION:60",
+            "latitude": 2.4701,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.2302,
+            "name": "TAMPIN"
+        },
+        {
+            "id": "LOCATION:61",
+            "latitude": 3.413179,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.0466376,
+            "name": "BENTONG"
+        },
+        {
+            "id": "LOCATION:62",
+            "latitude": 3.33333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.5,
+            "name": "BERA"
+        },
+        {
+            "id": "LOCATION:63",
+            "latitude": 4.469793,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.4703104,
+            "name": "CAMERON HIGHLANDS"
+        },
+        {
+            "id": "LOCATION:64",
+            "latitude": 3.936,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.3626,
+            "name": "JERANTUT"
+        },
+        {
+            "id": "LOCATION:65",
+            "latitude": 3.8077,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.326,
+            "name": "KUANTAN"
+        },
+        {
+            "id": "LOCATION:66",
+            "latitude": 4.3430119,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.8803489,
+            "name": "LIPIS"
+        },
+        {
+            "id": "LOCATION:67",
+            "latitude": 3.586,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.773,
+            "name": "MARAN"
+        },
+        {
+            "id": "LOCATION:68",
+            "latitude": 3.4836,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.3996,
+            "name": "PEKAN"
+        },
+        {
+            "id": "LOCATION:69",
+            "latitude": 3.88333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.83333,
+            "name": "RAUB"
+        },
+        {
+            "id": "LOCATION:70",
+            "latitude": 2.7083,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.5047,
+            "name": "ROMPIN"
+        },
+        {
+            "id": "LOCATION:71",
+            "latitude": 3.460309,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.4715911,
+            "name": "TEMERLOH"
+        },
+        {
+            "id": "LOCATION:870",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:8",
+            "longitude": null,
+            "name": "PULAU TIOMAN"
+        },
+        {
+            "id": "LOCATION:757",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "NORTHEAST PENANG ISLAND"
+        },
+        {
+            "id": "LOCATION:75",
+            "latitude": 5.3917896,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.2906023,
+            "name": "TIMUR LAUT"
+        },
+        {
+            "id": "LOCATION:761",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "SOUTH SEBERANG PERAI"
+        },
+        {
+            "id": "LOCATION:760",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "CENTRAL SEBERANG PERAI"
+        },
+        {
+            "id": "LOCATION:759",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "NORTH SEBERANG PERAI"
+        },
+        {
+            "id": "LOCATION:756",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "SOUTHWEST PENANG ISLAND"
+        },
+        {
+            "id": "LOCATION:684",
+            "latitude": 5.211327,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4673844,
+            "name": "SEBERANG PERAI SELATAN"
+        },
+        {
+            "id": "LOCATION:683",
+            "latitude": 5.3647665,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4503161,
+            "name": "SEBERANG PERAI TENGAH"
+        },
+        {
+            "id": "LOCATION:682",
+            "latitude": 5.4838717,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4337653,
+            "name": "SEBERANG PERAI UTARA"
+        },
+        {
+            "id": "LOCATION:342",
+            "latitude": 5.351117,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.2338168,
+            "name": "BARAT DAYA"
+        },
+        {
+            "id": "LOCATION:869",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": null,
+            "name": "SELAMA"
+        },
+        {
+            "id": "LOCATION:785",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": null,
+            "name": "LARUT MATANG"
+        },
+        {
+            "id": "LOCATION:77",
+            "latitude": 3.9454336,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.9756732,
+            "name": "HILIR PERAK"
+        },
+        {
+            "id": "LOCATION:76",
+            "latitude": 4.0514081,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.3483544,
+            "name": "BATANG PADANG"
+        },
+        {
+            "id": "LOCATION:432",
+            "latitude": 4.2510996,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.058577,
+            "name": "KAMPAR"
+        },
+        {
+            "id": "LOCATION:341",
+            "latitude": 4.779346,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.6962359,
+            "name": "LARUT, MATANG & SELAMA"
+        },
+        {
+            "id": "LOCATION:435",
+            "latitude": 3.7127301,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.4669059,
+            "name": "MUALLIM"
+        },
+        {
+            "id": "LOCATION:78",
+            "latitude": 5.4504199,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.3091895,
+            "name": "HULU PERAK"
+        },
+        {
+            "id": "LOCATION:433",
+            "latitude": 3.9739429,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.7386851,
+            "name": "BAGAN DATUK"
+        },
+        {
+            "id": "LOCATION:83",
+            "latitude": 4.2766476,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.6943256,
+            "name": "MANJUNG"
+        },
+        {
+            "id": "LOCATION:84",
+            "latitude": 4.265197,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.933448,
+            "name": "PERAK TENGAH"
+        },
+        {
+            "id": "LOCATION:81",
+            "latitude": 4.76667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.93333,
+            "name": "KUALA KANGSAR"
+        },
+        {
+            "id": "LOCATION:80",
+            "latitude": 4.5158319,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.160595,
+            "name": "KINTA"
+        },
+        {
+            "id": "LOCATION:79",
+            "latitude": 4.9902264,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.5482652,
+            "name": "KERIAN"
+        },
+        {
+            "id": "LOCATION:752",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:11",
+            "longitude": null,
+            "name": "PERLIS"
+        },
+        {
+            "id": "LOCATION:89",
+            "latitude": 2.91667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:12",
+            "longitude": 101.7,
+            "name": "PUTRAJAYA"
+        },
+        {
+            "id": "LOCATION:250",
+            "latitude": 6.08333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.33333,
+            "name": "TUARAN"
+        },
+        {
+            "id": "LOCATION:249",
+            "latitude": 5.83333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.25,
+            "name": "PENAMPANG"
+        },
+        {
+            "id": "LOCATION:248",
+            "latitude": 5.73333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 115.93333,
+            "name": "PAPAR"
+        },
+        {
+            "id": "LOCATION:798",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "PENSIANGAN"
+        },
+        {
+            "id": "LOCATION:799",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "PAITAN"
+        },
+        {
+            "id": "LOCATION:343",
+            "latitude": 5.0397959,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.4240058,
+            "name": "NABAWAN"
+        },
+        {
+            "id": "LOCATION:247",
+            "latitude": 5.0,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 118.0,
+            "name": "LAHAD DATU"
+        },
+        {
+            "id": "LOCATION:246",
+            "latitude": 6.8837,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.8477,
+            "name": "KUDAT"
+        },
+        {
+            "id": "LOCATION:871",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "MEMBAKUT"
+        },
+        {
+            "id": "LOCATION:872",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "SOOK"
+        },
+        {
+            "id": "LOCATION:245",
+            "latitude": 5.25,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.25,
+            "name": "KENINGAU"
+        },
+        {
+            "id": "LOCATION:244",
+            "latitude": 5.41667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 115.41667,
+            "name": "KUALA PENYU"
+        },
+        {
+            "id": "LOCATION:243",
+            "latitude": 6.41667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.75,
+            "name": "KOTA MARUDU"
+        },
+        {
+            "id": "LOCATION:242",
+            "latitude": 5.41667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 117.58333,
+            "name": "KINABATANGAN"
+        },
+        {
+            "id": "LOCATION:240",
+            "latitude": 6.351,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.4305,
+            "name": "KOTA BELUD"
+        },
+        {
+            "id": "LOCATION:876",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "LABUAN"
+        },
+        {
+            "id": "LOCATION:873",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "KALABAKAN"
+        },
+        {
+            "id": "LOCATION:874",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": null,
+            "name": "LABUK & SUGUT"
+        },
+        {
+            "id": "LOCATION:239",
+            "latitude": 5.8956,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 117.5557,
+            "name": "BELURAN"
+        },
+        {
+            "id": "LOCATION:454",
+            "latitude": 5.0669967,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.7498352,
+            "name": "TONGOD"
+        },
+        {
+            "id": "LOCATION:455",
+            "latitude": 5.6286757,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 117.1164687,
+            "name": "TELUPID"
+        },
+        {
+            "id": "LOCATION:452",
+            "latitude": 4.7258393,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 117.8687431,
+            "name": "KUNAK"
+        },
+        {
+            "id": "LOCATION:447",
+            "latitude": 5.8806047,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.0215037,
+            "name": "PUTATAN"
+        },
+        {
+            "id": "LOCATION:258",
+            "latitude": 5.13333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 115.95,
+            "name": "TENOM"
+        },
+        {
+            "id": "LOCATION:257",
+            "latitude": 4.2498,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 117.8871,
+            "name": "TAWAU"
+        },
+        {
+            "id": "LOCATION:256",
+            "latitude": 5.71667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.4,
+            "name": "TAMBUNAN"
+        },
+        {
+            "id": "LOCATION:255",
+            "latitude": 5.08333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 115.55,
+            "name": "SIPITANG"
+        },
+        {
+            "id": "LOCATION:241",
+            "latitude": 5.9749,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.0724,
+            "name": "KOTA KINABALU"
+        },
+        {
+            "id": "LOCATION:238",
+            "latitude": 5.3473,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 115.7455,
+            "name": "BEAUFORT"
+        },
+        {
+            "id": "LOCATION:457",
+            "latitude": 6.7461559,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.9735866,
+            "name": "PITAS"
+        },
+        {
+            "id": "LOCATION:252",
+            "latitude": 5.75,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 118.0,
+            "name": "SANDAKAN"
+        },
+        {
+            "id": "LOCATION:254",
+            "latitude": 4.5,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 118.33333,
+            "name": "SEMPORNA"
+        },
+        {
+            "id": "LOCATION:251",
+            "latitude": 5.91667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.75,
+            "name": "RANAU"
+        },
+        {
+            "id": "LOCATION:882",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BARIO"
+        },
+        {
+            "id": "LOCATION:270",
+            "latitude": 1.58333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 109.75,
+            "name": "LUNDU"
+        },
+        {
+            "id": "LOCATION:545",
+            "latitude": 1.58333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 110.33333,
+            "name": "KUCHING"
+        },
+        {
+            "id": "LOCATION:548",
+            "latitude": 1.43333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.5,
+            "name": "SERIAN"
+        },
+        {
+            "id": "LOCATION:549",
+            "latitude": 2.88333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.85,
+            "name": "TEBEDU"
+        },
+        {
+            "id": "LOCATION:552",
+            "latitude": 1.28333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 110.48333,
+            "name": "SAMARAHAN"
+        },
+        {
+            "id": "LOCATION:554",
+            "latitude": 1.25,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.41667,
+            "name": "SRI AMAN"
+        },
+        {
+            "id": "LOCATION:556",
+            "latitude": 1.25,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.0,
+            "name": "LUBOK ANTU"
+        },
+        {
+            "id": "LOCATION:259",
+            "latitude": 2.7,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.78333,
+            "name": "BELAGA"
+        },
+        {
+            "id": "LOCATION:558",
+            "latitude": 1.6035119,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.1493143,
+            "name": "PUSA"
+        },
+        {
+            "id": "LOCATION:560",
+            "latitude": 1.75,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.41667,
+            "name": "SARATOK"
+        },
+        {
+            "id": "LOCATION:562",
+            "latitude": 2.11667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.51667,
+            "name": "SARIKEI"
+        },
+        {
+            "id": "LOCATION:563",
+            "latitude": 1.7886967,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.5589217,
+            "name": "PAKAN"
+        },
+        {
+            "id": "LOCATION:800",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "MARADONG"
+        },
+        {
+            "id": "LOCATION:458",
+            "latitude": 1.3812699,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 109.9717856,
+            "name": "BAU"
+        },
+        {
+            "id": "LOCATION:463",
+            "latitude": 1.5228954,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 110.5444191,
+            "name": "ASAJAYA"
+        },
+        {
+            "id": "LOCATION:565",
+            "latitude": 2.5810683,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.3055806,
+            "name": "JULAU"
+        },
+        {
+            "id": "LOCATION:566",
+            "latitude": 2.173648,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.4859702,
+            "name": "MERADONG"
+        },
+        {
+            "id": "LOCATION:567",
+            "latitude": 2.3,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.81667,
+            "name": "SIBU"
+        },
+        {
+            "id": "LOCATION:570",
+            "latitude": 2.3819939,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.3575922,
+            "name": "SELANGAU"
+        },
+        {
+            "id": "LOCATION:571",
+            "latitude": 2.66667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.25,
+            "name": "MUKAH"
+        },
+        {
+            "id": "LOCATION:573",
+            "latitude": 2.5810683,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.3055806,
+            "name": "DARO"
+        },
+        {
+            "id": "LOCATION:574",
+            "latitude": 2.70659,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.5009024,
+            "name": "MATU"
+        },
+        {
+            "id": "LOCATION:575",
+            "latitude": 2.5204055,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.891834,
+            "name": "DALAT"
+        },
+        {
+            "id": "LOCATION:577",
+            "latitude": 1.83333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.66667,
+            "name": "KAPIT"
+        },
+        {
+            "id": "LOCATION:578",
+            "latitude": 1.8100434,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.1928259,
+            "name": "SONG"
+        },
+        {
+            "id": "LOCATION:582",
+            "latitude": 3.33333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.16667,
+            "name": "BINTULU"
+        },
+        {
+            "id": "LOCATION:583",
+            "latitude": 2.6256245,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.8873536,
+            "name": "TATAU"
+        },
+        {
+            "id": "LOCATION:586",
+            "latitude": 4.16667,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.91667,
+            "name": "MIRI"
+        },
+        {
+            "id": "LOCATION:587",
+            "latitude": 1.8131082,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.3517944,
+            "name": "SUBIS"
+        },
+        {
+            "id": "LOCATION:589",
+            "latitude": 1.5539524,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 110.3489813,
+            "name": "TELANG USAN"
+        },
+        {
+            "id": "LOCATION:591",
+            "latitude": 4.1833,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 114.31667,
+            "name": "MARUDI"
+        },
+        {
+            "id": "LOCATION:592",
+            "latitude": 4.25,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 115.16667,
+            "name": "LIMBANG"
+        },
+        {
+            "id": "LOCATION:594",
+            "latitude": 4.8604,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 115.409,
+            "name": "LAWAS"
+        },
+        {
+            "id": "LOCATION:484",
+            "latitude": 3.9833543,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.8198486,
+            "name": "BELURU"
+        },
+        {
+            "id": "LOCATION:580",
+            "latitude": 2.0666881,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.5460612,
+            "name": "BUKIT MABONG"
+        },
+        {
+            "id": "LOCATION:561",
+            "latitude": 1.8802208,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.0420782,
+            "name": "KABONG"
+        },
+        {
+            "id": "LOCATION:569",
+            "latitude": 2.0,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 112.16667,
+            "name": "KANOWIT"
+        },
+        {
+            "id": "LOCATION:585",
+            "latitude": 3.1486401,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.2065161,
+            "name": "SEBAUH"
+        },
+        {
+            "id": "LOCATION:553",
+            "latitude": 1.2028472,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 110.6241892,
+            "name": "SIMUNJAN"
+        },
+        {
+            "id": "LOCATION:572",
+            "latitude": 2.2287788,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.2118119,
+            "name": "TANJUNG MANIS"
+        },
+        {
+            "id": "LOCATION:557",
+            "latitude": 1.5,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": 111.33333,
+            "name": "BETONG"
+        },
+        {
+            "id": "LOCATION:877",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SIBURAN"
+        },
+        {
+            "id": "LOCATION:878",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SEBUYAU"
+        },
+        {
+            "id": "LOCATION:879",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "GEDONG"
+        },
+        {
+            "id": "LOCATION:880",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PANTU"
+        },
+        {
+            "id": "LOCATION:881",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "LINGGA"
+        },
+        {
+            "id": "LOCATION:107",
+            "latitude": 3.1137,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.8142,
+            "name": "HULU LANGAT"
+        },
+        {
+            "id": "LOCATION:106",
+            "latitude": 3.3,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.7,
+            "name": "GOMBAK"
+        },
+        {
+            "id": "LOCATION:109",
+            "latitude": 3.0430916,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.4413921,
+            "name": "KLANG"
+        },
+        {
+            "id": "LOCATION:114",
+            "latitude": 2.75,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.66667,
+            "name": "SEPANG"
+        },
+        {
+            "id": "LOCATION:113",
+            "latitude": 3.58333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.11667,
+            "name": "SABAK BERNAM"
+        },
+        {
+            "id": "LOCATION:112",
+            "latitude": 3.10726,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.60671,
+            "name": "PETALING"
+        },
+        {
+            "id": "LOCATION:111",
+            "latitude": 3.33333,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.25,
+            "name": "KUALA SELANGOR"
+        },
+        {
+            "id": "LOCATION:110",
+            "latitude": 2.8,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.4,
+            "name": "KUALA LANGAT"
+        },
+        {
+            "id": "LOCATION:767",
+            "latitude": null,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "KELANG"
+        },
+        {
+            "id": "LOCATION:108",
+            "latitude": 3.5,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.58333,
+            "name": "HULU SELANGOR"
+        },
+        {
+            "id": "LOCATION:118",
+            "latitude": 4.1557225,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.3222106,
+            "name": "KEMAMAN"
+        },
+        {
+            "id": "LOCATION:116",
+            "latitude": 4.775,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4162,
+            "name": "DUNGUN"
+        },
+        {
+            "id": "LOCATION:115",
+            "latitude": 5.57107,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.51911,
+            "name": "BESUT"
+        },
+        {
+            "id": "LOCATION:436",
+            "latitude": 5.367765,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.033576,
+            "name": "KUALA NERUS"
+        },
+        {
+            "id": "LOCATION:121",
+            "latitude": 5.55008,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.73551,
+            "name": "SETIU"
+        },
+        {
+            "id": "LOCATION:120",
+            "latitude": 5.2056,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.2059,
+            "name": "MARANG"
+        },
+        {
+            "id": "LOCATION:119",
+            "latitude": 5.3302,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.1408,
+            "name": "KUALA TERENGGANU"
+        },
+        {
+            "id": "LOCATION:117",
+            "latitude": 5.0773524,
+            "locationcategoryid": "DISTRICT",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.8202438,
+            "name": "HULU TERENGGANU"
+        },
+        {
+            "id": "LOCATION:122",
+            "latitude": 1.915,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.1808,
+            "name": "AYER HITAM"
+        },
+        {
+            "id": "LOCATION:439",
+            "latitude": 1.532949,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.6450341,
+            "name": "KULAI"
+        },
+        {
+            "id": "LOCATION:134",
+            "latitude": 1.5,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.5,
+            "name": "PONTIAN"
+        },
+        {
+            "id": "LOCATION:131",
+            "latitude": 2.4312,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.8405,
+            "name": "MERSING"
+        },
+        {
+            "id": "LOCATION:130",
+            "latitude": 1.7381,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.8999,
+            "name": "KOTA TINGGI"
+        },
+        {
+            "id": "LOCATION:129",
+            "latitude": 2.0251,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.3328,
+            "name": "KLUANG"
+        },
+        {
+            "id": "LOCATION:128",
+            "latitude": 2.1495,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.7704,
+            "name": "PAGOH"
+        },
+        {
+            "id": "LOCATION:127",
+            "latitude": 2.0442,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.5689,
+            "name": "MUAR"
+        },
+        {
+            "id": "LOCATION:126",
+            "latitude": 2.2673,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.5453,
+            "name": "TANGKAK"
+        },
+        {
+            "id": "LOCATION:125",
+            "latitude": 2.385,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.021,
+            "name": "LABIS"
+        },
+        {
+            "id": "LOCATION:124",
+            "latitude": 1.4655,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.7578,
+            "name": "JOHOR BAHRU"
+        },
+        {
+            "id": "LOCATION:123",
+            "latitude": 1.8548,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.9325,
+            "name": "BATU PAHAT"
+        },
+        {
+            "id": "LOCATION:135",
+            "latitude": 2.5148,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 102.8158,
+            "name": "SEGAMAT"
+        },
+        {
+            "id": "LOCATION:136",
+            "latitude": 1.64131,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.66962,
+            "name": "SENAI"
+        },
+        {
+            "id": "LOCATION:137",
+            "latitude": 1.825,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.3107,
+            "name": "SIMPANG RENGGAM"
+        },
+        {
+            "id": "LOCATION:138",
+            "latitude": 2.0136,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.0659,
+            "name": "YONG PENG"
+        },
+        {
+            "id": "LOCATION:659",
+            "latitude": 1.4135905,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.6317194,
+            "name": "ISKANDAR PUTERI"
+        },
+        {
+            "id": "LOCATION:797",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": null,
+            "name": "BANDARAYA JOHOR BAHRU"
+        },
+        {
+            "id": "LOCATION:796",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": null,
+            "name": "PONTIAN KECIL"
+        },
+        {
+            "id": "LOCATION:795",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": null,
+            "name": "BANDAR PENGGARAM (BATU PAHAT)"
+        },
+        {
+            "id": "LOCATION:794",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": null,
+            "name": "BANDAR MAHARANI (MUAR)"
+        },
+        {
+            "id": "LOCATION:768",
+            "latitude": 1.4239,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.6485,
+            "name": "NUSAJAYA"
+        },
+        {
+            "id": "LOCATION:133",
+            "latitude": 1.462,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:1",
+            "longitude": 103.9053,
+            "name": "PASIR GUDANG"
+        },
+        {
+            "id": "LOCATION:146",
+            "latitude": 6.17055,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.51885,
+            "name": "POKOK SENA"
+        },
+        {
+            "id": "LOCATION:784",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": null,
+            "name": "BANDARAYA ALOR STAR"
+        },
+        {
+            "id": "LOCATION:139",
+            "latitude": 6.12104,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.36014,
+            "name": "ALOR STAR"
+        },
+        {
+            "id": "LOCATION:140",
+            "latitude": 5.67806,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.9177,
+            "name": "BALING"
+        },
+        {
+            "id": "LOCATION:141",
+            "latitude": 6.26812,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.42167,
+            "name": "JITRA"
+        },
+        {
+            "id": "LOCATION:142",
+            "latitude": 6.25844,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.61264,
+            "name": "KUALA NERANG"
+        },
+        {
+            "id": "LOCATION:143",
+            "latitude": 5.32403,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.60851,
+            "name": "KULIM"
+        },
+        {
+            "id": "LOCATION:145",
+            "latitude": 5.98458,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.60732,
+            "name": "PENDANG"
+        },
+        {
+            "id": "LOCATION:426",
+            "latitude": 5.2093299,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.6119237,
+            "name": "SERDANG"
+        },
+        {
+            "id": "LOCATION:147",
+            "latitude": 6.03482,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.8603,
+            "name": "SIK"
+        },
+        {
+            "id": "LOCATION:148",
+            "latitude": 5.647,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.48772,
+            "name": "SUNGAI PETANI"
+        },
+        {
+            "id": "LOCATION:149",
+            "latitude": 5.7905,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:2",
+            "longitude": 100.39426,
+            "name": "YAN"
+        },
+        {
+            "id": "LOCATION:150",
+            "latitude": 6.06667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.4,
+            "name": "BACHOK"
+        },
+        {
+            "id": "LOCATION:151",
+            "latitude": 4.8823,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.9644,
+            "name": "GUA MUSANG"
+        },
+        {
+            "id": "LOCATION:152",
+            "latitude": 5.71493,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.88418,
+            "name": "JELI"
+        },
+        {
+            "id": "LOCATION:153",
+            "latitude": 6.05666,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.26451,
+            "name": "KOTA BHARU"
+        },
+        {
+            "id": "LOCATION:154",
+            "latitude": 5.5313,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.19925,
+            "name": "KUALA KRAI"
+        },
+        {
+            "id": "LOCATION:155",
+            "latitude": 4.7046137,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.5553148,
+            "name": "LOJING"
+        },
+        {
+            "id": "LOCATION:156",
+            "latitude": 5.76407,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.21414,
+            "name": "MACHANG"
+        },
+        {
+            "id": "LOCATION:158",
+            "latitude": 5.83333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.4,
+            "name": "PASIR PUTEH"
+        },
+        {
+            "id": "LOCATION:160",
+            "latitude": 5.66667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.0,
+            "name": "TANAH MERAH"
+        },
+        {
+            "id": "LOCATION:161",
+            "latitude": 6.19776,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.17098,
+            "name": "TUMPAT"
+        },
+        {
+            "id": "LOCATION:157",
+            "latitude": 6.0424976,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.1427782,
+            "name": "PASIR MAS"
+        },
+        {
+            "id": "LOCATION:159",
+            "latitude": 6.021325,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:3",
+            "longitude": 101.9732687,
+            "name": "RANTAU PANJANG"
+        },
+        {
+            "id": "LOCATION:168",
+            "latitude": 3.23581,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.66958,
+            "name": "SELAYANG"
+        },
+        {
+            "id": "LOCATION:162",
+            "latitude": 3.15,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.76667,
+            "name": "AMPANG"
+        },
+        {
+            "id": "LOCATION:163",
+            "latitude": 3.12222,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.67606,
+            "name": "BANGSAR"
+        },
+        {
+            "id": "LOCATION:164",
+            "latitude": 5.63052,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 102.6479,
+            "name": "BUKIT BINTANG"
+        },
+        {
+            "id": "LOCATION:165",
+            "latitude": 3.05,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.76667,
+            "name": "CHERAS"
+        },
+        {
+            "id": "LOCATION:166",
+            "latitude": 3.1484,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.6779,
+            "name": "JALAN DUTA"
+        },
+        {
+            "id": "LOCATION:167",
+            "latitude": 3.21667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.63333,
+            "name": "KEPONG"
+        },
+        {
+            "id": "LOCATION:169",
+            "latitude": 3.18333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.7,
+            "name": "SETAPAK"
+        },
+        {
+            "id": "LOCATION:170",
+            "latitude": 3.05,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.7,
+            "name": "SUNGAI BESI"
+        },
+        {
+            "id": "LOCATION:340",
+            "latitude": 3.1429996,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:4",
+            "longitude": 101.6947998,
+            "name": "KUALA LUMPUR"
+        },
+        {
+            "id": "LOCATION:174",
+            "latitude": 2.196,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.2405,
+            "name": "BANDARAYA MELAKA"
+        },
+        {
+            "id": "LOCATION:175",
+            "latitude": 2.3125,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.2805,
+            "name": "DURIAN TUNGGAL"
+        },
+        {
+            "id": "LOCATION:176",
+            "latitude": 2.3096,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.4281,
+            "name": "JASIN"
+        },
+        {
+            "id": "LOCATION:177",
+            "latitude": 2.3585,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.1029,
+            "name": "MASJID TANAH"
+        },
+        {
+            "id": "LOCATION:178",
+            "latitude": 2.1449,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.4251,
+            "name": "MERLIMAU"
+        },
+        {
+            "id": "LOCATION:179",
+            "latitude": 2.2601,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.1523,
+            "name": "TANGGA BATU"
+        },
+        {
+            "id": "LOCATION:173",
+            "latitude": 2.25368,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.25044,
+            "name": "AYER KEROH"
+        },
+        {
+            "id": "LOCATION:766",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": null,
+            "name": "MELAKA CITY"
+        },
+        {
+            "id": "LOCATION:793",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": null,
+            "name": "BANDAR MELAKA"
+        },
+        {
+            "id": "LOCATION:172",
+            "latitude": 2.3804,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:6",
+            "longitude": 102.2089,
+            "name": "ALOR GAJAH"
+        },
+        {
+            "id": "LOCATION:184",
+            "latitude": 2.7389,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.2487,
+            "name": "KUALA PILAH"
+        },
+        {
+            "id": "LOCATION:185",
+            "latitude": 2.8255,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.8111,
+            "name": "NILAI"
+        },
+        {
+            "id": "LOCATION:186",
+            "latitude": 2.5228,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.7959,
+            "name": "PORT DICKSON"
+        },
+        {
+            "id": "LOCATION:187",
+            "latitude": 2.5897,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.0913,
+            "name": "REMBAU"
+        },
+        {
+            "id": "LOCATION:188",
+            "latitude": 2.7297,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.9381,
+            "name": "SEREMBAN"
+        },
+        {
+            "id": "LOCATION:189",
+            "latitude": 2.4701,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.2302,
+            "name": "TAMPIN"
+        },
+        {
+            "id": "LOCATION:182",
+            "latitude": 2.8026,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.3682,
+            "name": "JEMPOL"
+        },
+        {
+            "id": "LOCATION:181",
+            "latitude": 2.8654,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.9137,
+            "name": "JELEBU"
+        },
+        {
+            "id": "LOCATION:180",
+            "latitude": 2.5832,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.6117,
+            "name": "GEMAS"
+        },
+        {
+            "id": "LOCATION:792",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": null,
+            "name": "BANDAR SERI JEMPOL"
+        },
+        {
+            "id": "LOCATION:781",
+            "latitude": 2.72561,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 101.79606,
+            "name": "PDSA ENSTEK"
+        },
+        {
+            "id": "LOCATION:183",
+            "latitude": 2.9395,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:7",
+            "longitude": 102.0704,
+            "name": "KUALA KLAWANG"
+        },
+        {
+            "id": "LOCATION:199",
+            "latitude": 3.4836,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.3996,
+            "name": "PEKAN"
+        },
+        {
+            "id": "LOCATION:198",
+            "latitude": 3.0627,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.0892,
+            "name": "MUADZAM SHAH"
+        },
+        {
+            "id": "LOCATION:197",
+            "latitude": 3.4854,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.3484,
+            "name": "MENTAKAB"
+        },
+        {
+            "id": "LOCATION:196",
+            "latitude": 3.586,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.773,
+            "name": "MARAN"
+        },
+        {
+            "id": "LOCATION:195",
+            "latitude": 2.81667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.48333,
+            "name": "KUALA ROMPIN"
+        },
+        {
+            "id": "LOCATION:194",
+            "latitude": 4.1842,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.0468,
+            "name": "KUALA LIPIS"
+        },
+        {
+            "id": "LOCATION:193",
+            "latitude": 3.8077,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.326,
+            "name": "KUANTAN"
+        },
+        {
+            "id": "LOCATION:191",
+            "latitude": 3.33333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.5,
+            "name": "BERA"
+        },
+        {
+            "id": "LOCATION:200",
+            "latitude": 3.88333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.83333,
+            "name": "RAUB"
+        },
+        {
+            "id": "LOCATION:201",
+            "latitude": 3.4506,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.4176,
+            "name": "TEMERLOH"
+        },
+        {
+            "id": "LOCATION:202",
+            "latitude": 3.2462,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.4155,
+            "name": "TRIANG"
+        },
+        {
+            "id": "LOCATION:190",
+            "latitude": 3.51667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.9,
+            "name": "BENTONG"
+        },
+        {
+            "id": "LOCATION:773",
+            "latitude": 3.9707,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.3479,
+            "name": "BATU EMBUN"
+        },
+        {
+            "id": "LOCATION:192",
+            "latitude": 3.936,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.3626,
+            "name": "JERANTUT"
+        },
+        {
+            "id": "LOCATION:212",
+            "latitude": 5.16586,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.47793,
+            "name": "NIBONG TEBAL"
+        },
+        {
+            "id": "LOCATION:203",
+            "latitude": 5.4,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.28333,
+            "name": "AYER ITAM"
+        },
+        {
+            "id": "LOCATION:204",
+            "latitude": 5.34916,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.23938,
+            "name": "BALIK PULAU"
+        },
+        {
+            "id": "LOCATION:205",
+            "latitude": 5.29992,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.26052,
+            "name": "BAYAN LEPAS"
+        },
+        {
+            "id": "LOCATION:206",
+            "latitude": 2.2672,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 102.1149,
+            "name": "BATU KAWAN"
+        },
+        {
+            "id": "LOCATION:207",
+            "latitude": 5.3991,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.36382,
+            "name": "BUTTERWORTH"
+        },
+        {
+            "id": "LOCATION:208",
+            "latitude": 5.36301,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4667,
+            "name": "BUKIT MERTAJAM"
+        },
+        {
+            "id": "LOCATION:209",
+            "latitude": 5.35064,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.43042,
+            "name": "BUKIT TENGAH"
+        },
+        {
+            "id": "LOCATION:210",
+            "latitude": 5.41123,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.33543,
+            "name": "GEORGETOWN"
+        },
+        {
+            "id": "LOCATION:211",
+            "latitude": 5.51707,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4265,
+            "name": "KEPALA BATAS"
+        },
+        {
+            "id": "LOCATION:213",
+            "latitude": 5.38333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.38333,
+            "name": "PERAI"
+        },
+        {
+            "id": "LOCATION:775",
+            "latitude": 5.3534,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.4053,
+            "name": "PRAI"
+        },
+        {
+            "id": "LOCATION:231",
+            "latitude": 3.83333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.4,
+            "name": "SLIM RIVER"
+        },
+        {
+            "id": "LOCATION:227",
+            "latitude": 4.85,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.73333,
+            "name": "TAIPING"
+        },
+        {
+            "id": "LOCATION:228",
+            "latitude": 4.18333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.26667,
+            "name": "TAPAH"
+        },
+        {
+            "id": "LOCATION:230",
+            "latitude": 4.0259,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.0213,
+            "name": "TELUK INTAN"
+        },
+        {
+            "id": "LOCATION:786",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": null,
+            "name": "BANDARAYA IPOH"
+        },
+        {
+            "id": "LOCATION:215",
+            "latitude": 5.0108,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.54101,
+            "name": "BAGAN SERAI"
+        },
+        {
+            "id": "LOCATION:774",
+            "latitude": 4.795,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.896,
+            "name": "LUBOK MERBAU"
+        },
+        {
+            "id": "LOCATION:216",
+            "latitude": 4.46916,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.04107,
+            "name": "BATU GAJAH"
+        },
+        {
+            "id": "LOCATION:217",
+            "latitude": 5.41667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.13333,
+            "name": "GERIK"
+        },
+        {
+            "id": "LOCATION:218",
+            "latitude": 4.4715,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.1663,
+            "name": "GOPENG"
+        },
+        {
+            "id": "LOCATION:219",
+            "latitude": 4.5841,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.0829,
+            "name": "IPOH"
+        },
+        {
+            "id": "LOCATION:431",
+            "latitude": 4.3519013,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.9782762,
+            "name": "SERI ISKANDAR"
+        },
+        {
+            "id": "LOCATION:220",
+            "latitude": 4.3,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.15,
+            "name": "KAMPAR"
+        },
+        {
+            "id": "LOCATION:434",
+            "latitude": 3.989949,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.785137,
+            "name": "BAGAN DATUK"
+        },
+        {
+            "id": "LOCATION:221",
+            "latitude": 4.76667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.93333,
+            "name": "KUALA KANGSAR"
+        },
+        {
+            "id": "LOCATION:222",
+            "latitude": 5.10633,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.96792,
+            "name": "LENGGONG"
+        },
+        {
+            "id": "LOCATION:223",
+            "latitude": 5.12671,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.49316,
+            "name": "PARIT BUNTAR"
+        },
+        {
+            "id": "LOCATION:224",
+            "latitude": 5.2236,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.69262,
+            "name": "SELAMA"
+        },
+        {
+            "id": "LOCATION:225",
+            "latitude": 4.3945,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 101.1947,
+            "name": "SUNGAI SIPUT"
+        },
+        {
+            "id": "LOCATION:226",
+            "latitude": 4.2168,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.6996,
+            "name": "SITIAWAN"
+        },
+        {
+            "id": "LOCATION:783",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:11",
+            "longitude": null,
+            "name": "KUALA PERLIS"
+        },
+        {
+            "id": "LOCATION:780",
+            "latitude": 6.6624,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:11",
+            "longitude": 100.3211,
+            "name": "PADANG BESAR"
+        },
+        {
+            "id": "LOCATION:753",
+            "latitude": 6.4407,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:11",
+            "longitude": 100.1979,
+            "name": "PERLIS"
+        },
+        {
+            "id": "LOCATION:237",
+            "latitude": 2.91667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:12",
+            "longitude": 101.7,
+            "name": "PUTRAJAYA"
+        },
+        {
+            "id": "LOCATION:826",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PENAWAR"
+        },
+        {
+            "id": "LOCATION:827",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "ULU TIRAM"
+        },
+        {
+            "id": "LOCATION:828",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KENINGAU"
+        },
+        {
+            "id": "LOCATION:770",
+            "latitude": 4.09,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": 114.89,
+            "name": "TAMAN NEGARA GUNUNG MULU"
+        },
+        {
+            "id": "LOCATION:771",
+            "latitude": 3.8,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": 113.78,
+            "name": "TAMAN NEGARA NIAH"
+        },
+        {
+            "id": "LOCATION:868",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "LIMBANG"
+        },
+        {
+            "id": "LOCATION:776",
+            "latitude": 4.0484,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": 114.8099,
+            "name": "MULU"
+        },
+        {
+            "id": "LOCATION:833",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KOTA KINABALU"
+        },
+        {
+            "id": "LOCATION:834",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TUARAN"
+        },
+        {
+            "id": "LOCATION:839",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "LAHAD DATU"
+        },
+        {
+            "id": "LOCATION:840",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TAWAU"
+        },
+        {
+            "id": "LOCATION:842",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SANDAKAN"
+        },
+        {
+            "id": "LOCATION:843",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BANDAR BARU SALAK TINGGI"
+        },
+        {
+            "id": "LOCATION:844",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SERENDAH"
+        },
+        {
+            "id": "LOCATION:845",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "MERU"
+        },
+        {
+            "id": "LOCATION:846",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KLANG"
+        },
+        {
+            "id": "LOCATION:847",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TANJONG KARANG"
+        },
+        {
+            "id": "LOCATION:848",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TELOK PANGLIMA GARANG"
+        },
+        {
+            "id": "LOCATION:849",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SUNGAI BESAR"
+        },
+        {
+            "id": "LOCATION:850",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SABAK"
+        },
+        {
+            "id": "LOCATION:851",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KELANA JAYA"
+        },
+        {
+            "id": "LOCATION:852",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "GOMBAK (TAMAN PERWIRA )"
+        },
+        {
+            "id": "LOCATION:853",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SRI GOMBAK"
+        },
+        {
+            "id": "LOCATION:854",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PUCHONG"
+        },
+        {
+            "id": "LOCATION:855",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BANDAR UTAMA"
+        },
+        {
+            "id": "LOCATION:856",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "ULU KELANG"
+        },
+        {
+            "id": "LOCATION:857",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BAHAU"
+        },
+        {
+            "id": "LOCATION:858",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SUNGAI UDANG"
+        },
+        {
+            "id": "LOCATION:859",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BATU BERENDAM"
+        },
+        {
+            "id": "LOCATION:860",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SRI AMAN"
+        },
+        {
+            "id": "LOCATION:861",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BINTULU"
+        },
+        {
+            "id": "LOCATION:862",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KAPIT"
+        },
+        {
+            "id": "LOCATION:863",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUCHING"
+        },
+        {
+            "id": "LOCATION:864",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "MIRI"
+        },
+        {
+            "id": "LOCATION:865",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "MUKAH"
+        },
+        {
+            "id": "LOCATION:866",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SARIKEI"
+        },
+        {
+            "id": "LOCATION:867",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SIBU"
+        },
+        {
+            "id": "LOCATION:801",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KANGAR"
+        },
+        {
+            "id": "LOCATION:802",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUAH"
+        },
+        {
+            "id": "LOCATION:803",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUALA KEDAH"
+        },
+        {
+            "id": "LOCATION:804",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "GURUN"
+        },
+        {
+            "id": "LOCATION:805",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "JURU"
+        },
+        {
+            "id": "LOCATION:806",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "JAWI"
+        },
+        {
+            "id": "LOCATION:807",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "GELUGOR"
+        },
+        {
+            "id": "LOCATION:808",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TANJUNG BUNGAH"
+        },
+        {
+            "id": "LOCATION:809",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TANJUNG TOKONG"
+        },
+        {
+            "id": "LOCATION:810",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BAYAN BARU"
+        },
+        {
+            "id": "LOCATION:811",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SUNGAI DUA - SUNGAI NIBONG"
+        },
+        {
+            "id": "LOCATION:812",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SUNGAI ARA"
+        },
+        {
+            "id": "LOCATION:813",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BANDAR BARU SERI MANJUNG"
+        },
+        {
+            "id": "LOCATION:814",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TANJONG MALIM"
+        },
+        {
+            "id": "LOCATION:815",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUBANG KERIAN"
+        },
+        {
+            "id": "LOCATION:816",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "JERTIH"
+        },
+        {
+            "id": "LOCATION:817",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KAMPONG RAJA"
+        },
+        {
+            "id": "LOCATION:818",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "CUKAI"
+        },
+        {
+            "id": "LOCATION:819",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "MARANG"
+        },
+        {
+            "id": "LOCATION:820",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BANDAR AL-MUKTAFI BILLAH SHAH"
+        },
+        {
+            "id": "LOCATION:821",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUALA BERANG"
+        },
+        {
+            "id": "LOCATION:822",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "BANDAR TUN ABDUL RAZAK, JENGKA"
+        },
+        {
+            "id": "LOCATION:823",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TANAH RATA - BRINCHANG"
+        },
+        {
+            "id": "LOCATION:824",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SKUDAI"
+        },
+        {
+            "id": "LOCATION:825",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PEKAN NENAS"
+        },
+        {
+            "id": "LOCATION:284",
+            "latitude": 2.8136,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.50185,
+            "name": "BANTING"
+        },
+        {
+            "id": "LOCATION:295",
+            "latitude": 3.08507,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.53281,
+            "name": "SHAH ALAM"
+        },
+        {
+            "id": "LOCATION:764",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "PORT KLANG"
+        },
+        {
+            "id": "LOCATION:537",
+            "latitude": 3.0430916,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.4413921,
+            "name": "PELABUHAN KLANG"
+        },
+        {
+            "id": "LOCATION:283",
+            "latitude": 2.9,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.78333,
+            "name": "BANGI"
+        },
+        {
+            "id": "LOCATION:294",
+            "latitude": 3.58333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.11667,
+            "name": "SABAK BERNAM"
+        },
+        {
+            "id": "LOCATION:293",
+            "latitude": 3.10726,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.60671,
+            "name": "PETALING JAYA"
+        },
+        {
+            "id": "LOCATION:291",
+            "latitude": 3.3213,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.5767,
+            "name": "RAWANG"
+        },
+        {
+            "id": "LOCATION:290",
+            "latitude": 3.33333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.25,
+            "name": "KUALA SELANGOR"
+        },
+        {
+            "id": "LOCATION:285",
+            "latitude": 3.23333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.7,
+            "name": "BATU CAVES"
+        },
+        {
+            "id": "LOCATION:289",
+            "latitude": 3.5638,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.6581,
+            "name": "KUALA KUBU BHARU"
+        },
+        {
+            "id": "LOCATION:782",
+            "latitude": 3.02205,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.53968,
+            "name": "KFC TAMAN SRI MUDA SHAH ALAM"
+        },
+        {
+            "id": "LOCATION:787",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "BANDAR BARU BANGI"
+        },
+        {
+            "id": "LOCATION:788",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "SELAYANG BARU"
+        },
+        {
+            "id": "LOCATION:789",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "BANDARAYA KUALA LUMPUR"
+        },
+        {
+            "id": "LOCATION:790",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "AMPANG JAYA"
+        },
+        {
+            "id": "LOCATION:791",
+            "latitude": null,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": null,
+            "name": "CHERAS SELATAN"
+        },
+        {
+            "id": "LOCATION:300",
+            "latitude": 3.04384,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.58062,
+            "name": "SUBANG JAYA"
+        },
+        {
+            "id": "LOCATION:299",
+            "latitude": 3.03333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.71667,
+            "name": "SERI KEMBANGAN"
+        },
+        {
+            "id": "LOCATION:298",
+            "latitude": 2.75,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.66667,
+            "name": "SEPANG"
+        },
+        {
+            "id": "LOCATION:297",
+            "latitude": 3.18333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.68333,
+            "name": "SENTUL"
+        },
+        {
+            "id": "LOCATION:288",
+            "latitude": 2.9927,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.7909,
+            "name": "KAJANG"
+        },
+        {
+            "id": "LOCATION:296",
+            "latitude": 2.9516,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.843,
+            "name": "SEMENYIH"
+        },
+        {
+            "id": "LOCATION:287",
+            "latitude": 3.13333,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.63333,
+            "name": "DAMANSARA"
+        },
+        {
+            "id": "LOCATION:286",
+            "latitude": 2.92281,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:15",
+            "longitude": 101.65718,
+            "name": "CYBERJAYA"
+        },
+        {
+            "id": "LOCATION:308",
+            "latitude": 4.6374,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4368,
+            "name": "PAKA"
+        },
+        {
+            "id": "LOCATION:307",
+            "latitude": 5.3302,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.1408,
+            "name": "KUALA TERENGGANU"
+        },
+        {
+            "id": "LOCATION:306",
+            "latitude": 4.5141,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4483,
+            "name": "KERTIH"
+        },
+        {
+            "id": "LOCATION:302",
+            "latitude": 5.57107,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.51911,
+            "name": "BESUT"
+        },
+        {
+            "id": "LOCATION:301",
+            "latitude": 5.52241,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.74854,
+            "name": "BANDAR PERMAISURI"
+        },
+        {
+            "id": "LOCATION:777",
+            "latitude": 4.5409,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4286,
+            "name": "KERTEH"
+        },
+        {
+            "id": "LOCATION:437",
+            "latitude": 5.3776776,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.0636803,
+            "name": "KUALA NERUS"
+        },
+        {
+            "id": "LOCATION:309",
+            "latitude": 5.55008,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.73551,
+            "name": "SETIU"
+        },
+        {
+            "id": "LOCATION:305",
+            "latitude": 4.21667,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.2,
+            "name": "KEMAMAN"
+        },
+        {
+            "id": "LOCATION:304",
+            "latitude": 5.7336,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.4897,
+            "name": "JERTEH"
+        },
+        {
+            "id": "LOCATION:303",
+            "latitude": 4.775,
+            "locationcategoryid": "TOWN",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4162,
+            "name": "DUNGUN"
+        },
+        {
+            "id": "LOCATION:316",
+            "latitude": 1.5402,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:1",
+            "longitude": 104.268,
+            "name": "DESARU"
+        },
+        {
+            "id": "LOCATION:327",
+            "latitude": 2.2205,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:1",
+            "longitude": 104.0668,
+            "name": "PULAU SIBU"
+        },
+        {
+            "id": "LOCATION:323",
+            "latitude": 6.36667,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:2",
+            "longitude": 99.8,
+            "name": "PULAU LANGKAWI"
+        },
+        {
+            "id": "LOCATION:332",
+            "latitude": 4.7,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:3",
+            "longitude": 102.466667,
+            "name": "TAMAN NEGARA KELANTAN"
+        },
+        {
+            "id": "LOCATION:314",
+            "latitude": 4.48333,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.45,
+            "name": "CAMERON HIGHLANDS"
+        },
+        {
+            "id": "LOCATION:315",
+            "latitude": 4.12557,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.39388,
+            "name": "CHERATING"
+        },
+        {
+            "id": "LOCATION:317",
+            "latitude": 3.39545,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.77915,
+            "name": "GENTING HIGHLANDS"
+        },
+        {
+            "id": "LOCATION:763",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": null,
+            "name": "TASIKH BERA"
+        },
+        {
+            "id": "LOCATION:762",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": null,
+            "name": "FRASER'S HILL"
+        },
+        {
+            "id": "LOCATION:544",
+            "latitude": 3.8166668,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.39915740000001,
+            "name": "TASIK BERA"
+        },
+        {
+            "id": "LOCATION:331",
+            "latitude": 4.6106103,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.4167082,
+            "name": "TAMAN NEGARA"
+        },
+        {
+            "id": "LOCATION:330",
+            "latitude": 3.529165,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 102.158058,
+            "name": "PUSAT KONSERVASI GAJAH KEBANGSAAN"
+        },
+        {
+            "id": "LOCATION:329",
+            "latitude": 2.7972,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 104.166,
+            "name": "PULAU TIOMAN"
+        },
+        {
+            "id": "LOCATION:312",
+            "latitude": 2.2872,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 103.6726,
+            "name": "BUKIT TINGGI"
+        },
+        {
+            "id": "LOCATION:313",
+            "latitude": 3.7126,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:8",
+            "longitude": 101.7412,
+            "name": "BUKIT FRASER"
+        },
+        {
+            "id": "LOCATION:310",
+            "latitude": 5.4709,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.24529,
+            "name": "BATU FERINGGI"
+        },
+        {
+            "id": "LOCATION:311",
+            "latitude": 2.3733,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:9",
+            "longitude": 102.5104,
+            "name": "BUKIT BENDERA"
+        },
+        {
+            "id": "LOCATION:334",
+            "latitude": 5.4500243,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:9",
+            "longitude": 100.1935435,
+            "name": "TAMAN NEGARA PULAU PINANG"
+        },
+        {
+            "id": "LOCATION:758",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:9",
+            "longitude": null,
+            "name": "PENANG HILL"
+        },
+        {
+            "id": "LOCATION:319",
+            "latitude": 4.2323,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.6298,
+            "name": "LUMUT"
+        },
+        {
+            "id": "LOCATION:324",
+            "latitude": 4.2311,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:10",
+            "longitude": 100.5599,
+            "name": "PULAU PANGKOR"
+        },
+        {
+            "id": "LOCATION:321",
+            "latitude": 2.8603852,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:12",
+            "longitude": 101.6265801,
+            "name": "PAYA INDAH WETLANDS"
+        },
+        {
+            "id": "LOCATION:328",
+            "latitude": 4.11472,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:13",
+            "longitude": 118.63444,
+            "name": "PULAU SIPADAN"
+        },
+        {
+            "id": "LOCATION:333",
+            "latitude": 6.1345,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:13",
+            "longitude": 116.6375,
+            "name": "TAMAN NEGARA KINABALU"
+        },
+        {
+            "id": "LOCATION:838",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PULAU MABUL"
+        },
+        {
+            "id": "LOCATION:841",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "SEPILOK"
+        },
+        {
+            "id": "LOCATION:829",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "KUNDASANG"
+        },
+        {
+            "id": "LOCATION:831",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PANTAI TANJUNG ARU"
+        },
+        {
+            "id": "LOCATION:830",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PULAU MANTANANI"
+        },
+        {
+            "id": "LOCATION:832",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "TAMAN TUNKU ABDUL RAHMAN"
+        },
+        {
+            "id": "LOCATION:835",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PULAU BOHEY DULANG"
+        },
+        {
+            "id": "LOCATION:836",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PULAU MATAKING"
+        },
+        {
+            "id": "LOCATION:837",
+            "latitude": null,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:14",
+            "longitude": null,
+            "name": "PULAU KAPALAI"
+        },
+        {
+            "id": "LOCATION:326",
+            "latitude": 5.77736,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.00759,
+            "name": "PULAU REDANG"
+        },
+        {
+            "id": "LOCATION:335",
+            "latitude": 4.8757231,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.9670403,
+            "name": "TAMAN NEGARA TERENGGANU"
+        },
+        {
+            "id": "LOCATION:336",
+            "latitude": 4.8132,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.4257,
+            "name": "TANJUNG JARA"
+        },
+        {
+            "id": "LOCATION:337",
+            "latitude": 5.0,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.8,
+            "name": "TASIK KENYIR"
+        },
+        {
+            "id": "LOCATION:322",
+            "latitude": 5.2214,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.2653,
+            "name": "PULAU KAPAS"
+        },
+        {
+            "id": "LOCATION:318",
+            "latitude": 4.35,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 103.48333,
+            "name": "KIJAL"
+        },
+        {
+            "id": "LOCATION:325",
+            "latitude": 5.9145,
+            "locationcategoryid": "TOURISTDEST",
+            "locationrootid": "LOCATION:16",
+            "longitude": 102.7397,
+            "name": "PULAU PERHENTIAN"
+        }
+    ]
+}

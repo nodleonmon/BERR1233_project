@@ -12,7 +12,7 @@
 //     std::string result = readApiToken("dummy_token.txt");
 //     assert(result == "test_secret_123"); // Fails loudly if not equal
 
-//     std::remove("dummy_token.txt");
+//     std::remove("dummy_token.txt");n
 //     std::cout << "[PASS] testReadApiToken\n";
 // }
 
