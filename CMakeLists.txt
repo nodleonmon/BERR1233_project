@@ -11,8 +11,10 @@ find_package(nlohmann_json REQUIRED)
 add_executable(app 
     weather_main.cpp
     src/request_and_parse.cpp
-    include/request_and_parse.hpp
+    src/Weather_Search.cpp
     tests/tests_api.cpp
+    include/request_and_parse.hpp
+    include/weather_searching.hpp
     include/weather_structs.hpp)
 
 # Link the libraries automatically (replaces -lcurl)
