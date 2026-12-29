@@ -1,4 +1,7 @@
 /Raven/
 /build/
 response.json
-.vscode/
+/build-vscode/
+/build-msvc/
+/.vscode/settings.json
+.vscode/settings.json
