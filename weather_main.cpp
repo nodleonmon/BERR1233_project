@@ -3,13 +3,13 @@
 #include "include/request_and_parse.hpp"
 #include "include/weather_structs.hpp"
 #include "include/raven_testing.hpp"
-
+#include "include/weather_sort.hpp" 
 
 using namespace std;
 using json = nlohmann::json;
 
 void HowToUseWeather(); //tutorial on how to use the Weather Class
-
+void weathersort(); //tutorial on how to use the WeatherSort Class
 
 
 
@@ -18,7 +18,7 @@ int main(){
     // HowToUseWeather();
 
     test_the_main();
-    
+    //  weathersort();
     return 0;
 }
 
@@ -45,4 +45,29 @@ void HowToUseWeather(){
         
         empty_data[0].print();// you can print them like so 
         empty_data[1].print();
+
+   
+
     }
+
+
+void weathersort(){
+    WeatherSort list;
+    list.loadSample();
+    int choice = -1;
+
+  while (choice != 0)
+  {
+      cout << "\n===== WEATHER APP =====\n"
+          << "1. Morning weather\n2. Afternoon weather\n3. Night weather\n"
+          << "4. Places by state\n5. Temperature\n6. Run tests\n0. Exit\nChoice: ";
+      if (!(cin >> choice)) break;    // stops if a letter is typed
+
+      if (choice == 1)      { list.sortMorning();     list.displayPeriod(0, "Morning weather"); }
+      else if (choice == 2) { list.sortAfternoon();   list.displayPeriod(1, "Afternoon weather"); }
+      else if (choice == 3) { list.sortNight();       list.displayPeriod(2, "Night weather"); }
+      else if (choice == 4) { list.sortPBS();         list.displayByState(); }
+      else if (choice == 5) { list.sortTemperature(); list.displayTemperature(); }
+      else if (choice == 6) { test_the_main(); }
+  }
+}
