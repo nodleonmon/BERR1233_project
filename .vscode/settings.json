@@ -3,5 +3,8 @@
     "cmake.debugConfig": {
         "cwd": "${workspaceFolder}"
     },
+    "cmake.configureSettings": {
+        "CMAKE_PREFIX_PATH": "${workspaceFolder}/Raven/install"
+    },
     "cmake.showOutputOnBuild" : "always"
 }

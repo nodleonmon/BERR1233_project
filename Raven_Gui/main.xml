@@ -1,0 +1,6 @@
+<Window Title="My window" Width="520" Height="360">
+	<VBox Spacing="8" Slot.Padding="16" Slot.VAlign="Center" Slot.HAlign="Center">
+		<Label Text="Label" Name="label_name"/>
+		<Button Text="test_button_2" Width="200" Height="200" OnClicked="test_function" Name="test_button_name"/>
+	</VBox>
+</Window>

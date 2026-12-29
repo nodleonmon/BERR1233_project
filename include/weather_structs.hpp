@@ -128,5 +128,7 @@ inline int Weather::print(){
     }
     catch(const exception& e){
         cerr<<"[EXCEPTION] cannot print because "<<e.what()<<endl; 
+        return -1;
     }
+    return -2;
 };
