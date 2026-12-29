@@ -6,5 +6,11 @@
     "cmake.configureSettings": {
         "CMAKE_PREFIX_PATH": "${workspaceFolder}/Raven/install"
     },
-    "cmake.showOutputOnBuild" : "always"
+    "cmake.showOutputOnBuild" : "always",
+        "cmake.buildDirectory": "${workspaceFolder}/build-vscode",
+        "cmake.cmakePath": "C:/Program Files/CMake/bin/cmake.exe",
+    "cmake.configureArgs": [
+        "-DCMAKE_TOOLCHAIN_FILE=C:/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "-DCMAKE_IGNORE_PREFIX_PATH=C:/msys64/mingw64"
+    ]
 }
