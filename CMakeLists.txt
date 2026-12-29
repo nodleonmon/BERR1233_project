@@ -18,8 +18,10 @@ add_executable(app
     src/Weather_Search.cpp
     tests/tests_api.cpp
     include/request_and_parse.hpp
-    tests/tests_api.cpp
-    include/weather_structs.hpp)
+    include/weather_searching.hpp
+    include/weather_sort.hpp
+    include/weather_structs.hpp
+    src/raven_testing.cpp)
 
 # Link the libraries automatically (replaces -lcurl)
 target_include_directories(app PRIVATE include)
