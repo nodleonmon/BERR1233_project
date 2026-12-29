@@ -1,3 +1,0 @@
-<Window Title="My window" Width="520" Height="360">
-	<VBox Spacing="8" Slot.Padding="16"/>
-</Window>
