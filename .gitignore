@@ -1,4 +1,4 @@
 /Raven/
 /build/
 response.json
-/tests
+.vscode/c_cpp_properties.json

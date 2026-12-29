@@ -20,5 +20,6 @@ add_executable(app
 
 # Link the libraries automatically (replaces -lcurl)
 target_include_directories(app PRIVATE include)
+# target_link_libraries(app PRIVATE Raven)
 target_link_libraries(app PRIVATE CURL::libcurl nlohmann_json::nlohmann_json)
 
